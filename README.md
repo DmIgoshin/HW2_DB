@@ -7,11 +7,11 @@
 <!-- # This is a Heading h1 -->
 ## Описание
 <!-- ###### This is a Heading h6 -->
-Перед началом работы с данными, их нужно загрузить. Предварительно я создал структуру базы данных в DBeaver.
+Перед началом работы с данными, их нужно загрузить. Предварительно я создал структуру базы данных через сервис [dbdiagram.io](https://dbdiagram.io/).
 
 ![This is an alt text.](/image/db_schema.png "This is a sample image.")
 
-Макет базы данных создавал с помощью кода:
+Макет базы данных в Dbeaver создавал с помощью кода:
 ```
 CREATE TABLE "customer" (
   "customer_id" integer PRIMARY KEY,
